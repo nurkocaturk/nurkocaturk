@@ -1,0 +1,5 @@
+compound_id,smiles
+Degrader-A,CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)O
+Degrader-B,COc1ccc(cc1)C(=O)Nc2ccc(cc2)S(=O)(=O)N
+Degrader-C (hook),O=C(Nc1ccccc1)c2cccc(c2)C(F)(F)F
+Inhibitor-X,CC1=NN(C(=O)C1)c2ccccc2Cl
