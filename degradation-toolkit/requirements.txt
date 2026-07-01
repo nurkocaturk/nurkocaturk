@@ -1,0 +1,7 @@
+streamlit>=1.30
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+plotly>=5.18
+rdkit>=2023.9
+openpyxl>=3.1
